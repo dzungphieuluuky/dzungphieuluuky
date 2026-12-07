@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" fill="none">
+  <defs>
+    <clipPath id="strip">
+      <rect x="0" y="0" width="900" height="24" />
+    </clipPath>
+    <style>
+      .flow {
+        animation: slide 6s linear infinite;
+      }
+      @keyframes slide {
+        from { transform: translateX(0px); }
+        to   { transform: translateX(-120px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#strip)">
+    <g class="flow">
+      <path d="M0 12 Q 30 3, 60 12 T 120 12 T 180 12 T 240 12 T 300 12 T 360 12 T 420 12 T 480 12 T 540 12 T 600 12 T 660 12 T 720 12 T 780 12 T 840 12 T 900 12 T 960 12 T 1020 12" stroke="#7A7A7A" stroke-width="1.6" stroke-linecap="round" fill="none" />
+    </g>
+  </g>
+</svg>

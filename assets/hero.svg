@@ -1,1 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" fill="none">
+  <defs>
+    <pattern id="halftone" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0A0A0A" opacity="0.12" />
+    </pattern>
 
+    <clipPath id="card-clip">
+      <rect x="8" y="8" width="876" height="256" rx="22" />
+    </clipPath>
+
+    <style>
+      .title {
+        font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 46px;
+        font-weight: 800;
+        letter-spacing: -1.5px;
+        fill: #0A0A0A;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 1px;
+        fill: #0A0A0A;
+      }
+      .sub {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 14px;
+        fill: #4A4A4A;
+      }
+      .jelly-float {
+        animation: jellyBob 3.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .jelly-shadow {
+        animation: shadowPulse 3.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .eye-blink {
+        animation: blink 4.4s infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .orbit-a {
+        animation: driftA 5s ease-in-out infinite;
+      }
+      .orbit-b {
+        animation: driftB 6.2s ease-in-out infinite;
+      }
+      .spin-slow {
+        animation: spinSlow 18s linear infinite;
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      .wave-slide {
+        animation: waveMove 7s linear infinite;
+      }
+      .dot-pulse {
+        animation: pulse 2s ease-in-out infinite;
+      }
+
+      @keyframes jellyBob {
+        0%, 100% { transform: translateY(0px) scale(1, 1); }
+        45%      { transform: translateY(-10px) scale(0.96, 1.05); }
+        75%      { transform: translateY(3px) scale(1.04, 0.95); }
+      }
+      @keyframes shadowPulse {
+        0%, 100% { transform: scaleX(1); opacity: 0.16; }
+        45%      { transform: scaleX(0.82); opacity: 0.09; }
+        75%      { transform: scaleX(1.08); opacity: 0.22; }
+      }
+      @keyframes blink {
+        0%, 46%, 50%, 100% { transform: scaleY(1); }
+        48%                { transform: scaleY(0.12); }
+      }
+      @keyframes driftA {
+        0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+        50%      { transform: translate(6px, -8px) rotate(12deg); }
+      }
+      @keyframes driftB {
+        0%, 100% { transform: translate(0px, 0px); }
+        50%      { transform: translate(-7px, 7px); }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+      }
+      @keyframes waveMove {
+        from { transform: translateX(0px); }
+        to   { transform: translateX(-180px); }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50%      { opacity: 0.25; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="15" y="15" width="876" height="256" rx="22" fill="#0A0A0A" />
+
+  
+  <rect x="8" y="8" width="876" height="256" rx="22" fill="#FAFAFA" stroke="#0A0A0A" stroke-width="2.5" />
+
+  
+  <g clip-path="url(#card-clip)">
+    
+    <rect x="8" y="8" width="876" height="256" fill="url(#halftone)" />
+
+    
+    <g class="wave-slide" opacity="0.16">
+      <path d="M0 240 Q 45 224, 90 240 T 180 240 T 270 240 T 360 240 T 450 240 T 540 240 T 630 240 T 720 240 T 810 240 T 900 240 T 990 240 T 1080 240 L 1080 280 L 0 280 Z" fill="#0A0A0A" />
+    </g>
+    <g class="wave-slide">
+      <path d="M0 242 Q 45 228, 90 242 T 180 242 T 270 242 T 360 242 T 450 242 T 540 242 T 630 242 T 720 242 T 810 242 T 900 242 T 990 242 T 1080 242" stroke="#0A0A0A" stroke-width="1.8" fill="none" />
+    </g>
+
+    
+    <g transform="translate(54, 48)">
+      
+      <rect x="0" y="0" width="212" height="28" rx="14" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1.8" />
+      <circle cx="16" cy="14" r="4" fill="#0A0A0A" class="dot-pulse" />
+      <text x="28" y="18.5" class="mono">LAB.NOTE // GEN-AI</text>
+
+      
+      <text x="0" y="92" class="title">dzungphieuluuky</text>
+
+      
+      <text x="2" y="128" class="sub">diffusion · reinforcement learning · representation</text>
+
+      
+      <g transform="translate(2, 152)" fill="#0A0A0A">
+        <rect x="0" y="0" width="32" height="3" rx="1.5" />
+        <rect x="40" y="0" width="12" height="3" rx="1.5" />
+        <rect x="60" y="0" width="6" height="3" rx="1.5" />
+        <rect x="74" y="0" width="3" height="3" rx="1.5" />
+      </g>
+    </g>
+
+    
+    <g transform="translate(650, 32)">
+      
+      <circle cx="95" cy="100" r="82" stroke="#0A0A0A" stroke-width="1.4" stroke-dasharray="5 7" opacity="0.35" class="spin-slow" />
+
+      
+      <g class="orbit-a" transform="translate(8, 22)">
+        <path d="M12 0 L15 9 L24 12 L15 15 L12 24 L9 15 L0 12 L9 9 Z" fill="#0A0A0A" />
+      </g>
+
+      
+      <g class="orbit-b" transform="translate(174, 140)">
+        <circle cx="10" cy="10" r="8" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2.2" />
+      </g>
+
+      
+      <g class="orbit-b" transform="translate(168, 26)">
+        <rect x="0" y="0" width="22" height="10" rx="5" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2" transform="rotate(-24 11 5)" />
+      </g>
+
+      
+      <ellipse cx="95" cy="182" rx="48" ry="8" fill="#0A0A0A" class="jelly-shadow" />
+
+      
+      <g class="jelly-float">
+        
+        <path d="M40 126 C36 82, 54 44, 95 44 C136 44, 154 82, 150 126 C148 152, 134 166, 118 164 C108 163, 104 156, 95 156 C86 156, 82 163, 72 164 C56 166, 42 152, 40 126 Z" fill="#0A0A0A" transform="translate(5, 5)" />
+
+        
+        <path d="M40 126 C36 82, 54 44, 95 44 C136 44, 154 82, 150 126 C148 152, 134 166, 118 164 C108 163, 104 156, 95 156 C86 156, 82 163, 72 164 C56 166, 42 152, 40 126 Z" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3" stroke-linejoin="round" />
+
+        
+        <path d="M62 72 C68 60, 80 56, 90 57" stroke="#0A0A0A" stroke-width="2.5" stroke-linecap="round" opacity="0.22" />
+        <circle cx="57" cy="83" r="2.2" fill="#0A0A0A" opacity="0.22" />
+
+        
+        <g class="eye-blink">
+          <ellipse cx="77" cy="102" rx="5.5" ry="7.5" fill="#0A0A0A" />
+          <circle cx="75.2" cy="99.5" r="2" fill="#FFFFFF" />
+          <ellipse cx="113" cy="102" rx="5.5" ry="7.5" fill="#0A0A0A" />
+          <circle cx="111.2" cy="99.5" r="2" fill="#FFFFFF" />
+        </g>
+
+        
+        <path d="M87 118 Q95 125 103 118" stroke="#0A0A0A" stroke-width="2.6" stroke-linecap="round" fill="none" />
+      </g>
+    </g>
+  </g>
+</svg>
