@@ -1,54 +1,118 @@
-# 🌟 dzungphieuluuky
+<div align="center">
 
-**Deep Learning | Reinforcement Learning | Diffusion Modeling**
+<a href="https://dzungphieuluuky.github.io">
+  <img src="./assets/hero.svg" alt="dzungphieuluuky — Deep Learning, RL & Diffusion Modeling" width="100%" />
+</a>
 
-Undergraduate student passionate about advancing generative AI through the intersection of reinforcement learning and diffusion models. I'm also interested in how representation learning can be improved through intelligent neural architecture design.
+<br />
 
----
+<kbd> Deep Learning </kbd>  · 
+<kbd> Reinforcement Learning </kbd>  · 
+<kbd> Diffusion Modeling </kbd>
 
-## 🎯 About Me
+<br /><br />
 
-My interest includes but is not limited at:
+<sub>
+  Undergraduate researcher advancing generative AI at the intersection of <b>reinforcement learning</b> and <b>diffusion models</b>,<br />
+  with a focus on smarter neural architecture design for representation learning.
+</sub>
 
-- **Diffusion Models**: Interested in this architecture recently due to its inspiration from physics, specifically thermodynamics.
-- **Reinforcement Learning**: Exploring exploration-exploitation trade-off and designing more approaches to leverage experience better for decision-making.
-- **Representation Learning**: Designing novel architectures with advanced learning capabilities for high-dimensional data distributions.
+<br /><br />
 
----
+<a href="https://dzungphieuluuky.github.io">
+  <img src="https://img.shields.io/badge/PORTFOLIO_%E2%86%97-0A0A0A?style=for-the-badge" alt="Portfolio" />
+</a>
+<a href="mailto:pndung23@clc.fitus.edu.vn">
+  <img src="https://img.shields.io/badge/EMAIL-FFFFFF?style=for-the-badge&logo=gmail&logoColor=0A0A0A" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/dung-pham-99014b29a/">
+  <img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0A0A0A" alt="LinkedIn" />
+</a>
 
-## 🛠️ Technical Toolkit
+</div>
 
-### **Languages**
-Python, C++, German (Duolingo)
+<br />
 
-### **AI/ML Frameworks**
-- **Core**: PyTorch, TensorFlow, transformers
-- **Specialization**: diffusers, Ray RLlib, Stable Baselines3
-- **Mathematics and MlOps**: NumPy, SciPy, Pandas, Scikit-learn, wandb
+<img src="./assets/wave.svg" alt="" width="100%" />
 
----
+### `01 // ABOUT ME`
 
-**[Portfolio →](https://dzungphieuluuky.github.io)**
+> My interests include—but aren't limited to—the messy borders between physics, learning, and decision-making:
 
----
+| Focus | Notes |
+| :--- | :--- |
+| **◉ Diffusion Models** | Drawn to the architecture through its physics roots—specifically non-equilibrium thermodynamics. |
+| **◈ Reinforcement Learning** | Exploring the exploration–exploitation trade-off and better ways to leverage past experience for decisions. |
+| **✦ Representation Learning** | Designing neural architectures that capture high-dimensional data distributions more cleanly. |
 
-## 💡 What I'm Learning
+<br />
 
-- **deep-ml.com**: Solving daily quests to avoid corruption from vibe coding
-- **German Language**: Duolingo, learning basic vocabulary
-- **Diffusion modeling**: How diffusion works, actually?
-- **Deep reinforcement learning**: Reference **Reinforcement Learning: An Introduction** by Sutton & Barto
+### `02 // TECHNICAL TOOLKIT`
 
----
+<table>
+  <tr>
+    <td width="28%"><b>Languages</b></td>
+    <td>
+      <kbd>Python</kbd>
+      <kbd>C++</kbd>
+      <kbd>German (Duolingo)</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Core ML</b></td>
+    <td>
+      <kbd>PyTorch</kbd>
+      <kbd>TensorFlow</kbd>
+      <kbd>transformers</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Specialization</b></td>
+    <td>
+      <kbd>diffusers</kbd>
+      <kbd>Ray RLlib</kbd>
+      <kbd>Stable Baselines3</kbd>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Math & MLOps</b></td>
+    <td>
+      <kbd>NumPy</kbd>
+      <kbd>SciPy</kbd>
+      <kbd>Pandas</kbd>
+      <kbd>Scikit-learn</kbd>
+      <kbd>wandb</kbd>
+    </td>
+  </tr>
+</table>
 
-## 📫 Connect With Me
+<br />
 
-I love discussing deep learning stuff and its mysteries:
+### `03 // CURRENTLY LEARNING`
 
-| Platform | URL |
-|----------|-----|
-| 🌐 **Website** | [dzungphieuluuky](https://dzungphieuluuky.github.io) |
-| 📧 **Email** | [Work Email](mailto:pndung23@clc.fitus.edu.vn) |
-| 💼 **LinkedIn** | [Dung Pham](https://www.linkedin.com/in/dung-pham-99014b29a/) |
+```text
+[x] deep-ml.com        ── Solving daily quests to avoid corruption from vibe coding
+[~] German             ── Duolingo, building basic vocabulary one streak at a time
+[~] Diffusion Models   ── How does diffusion actually work under the hood?
+[~] Deep RL            ── Reading "Reinforcement Learning: An Introduction" (Sutton & Barto)
+```
 
----
+<br />
+
+### `04 // CONNECT`
+
+<sub>Always happy to talk deep learning, generative models, and their weird edge cases.</sub>
+
+| Channel | Link |
+| :--- | :--- |
+| **Website** | [dzungphieuluuky.github.io ↗](https://dzungphieuluuky.github.io) |
+| **Email** | [pndung23@clc.fitus.edu.vn ↗](mailto:pndung23@clc.fitus.edu.vn) |
+| **LinkedIn** | [Dung Pham ↗](https://www.linkedin.com/in/dung-pham-99014b29a/) |
+
+<br />
+
+<img src="./assets/wave.svg" alt="" width="100%" />
+
+<div align="center">
+  <sub><code>MONO.PROFILE // DZUNGPHIEULUUKY</code></sub>
+</div>
