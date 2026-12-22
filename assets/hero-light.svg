@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="100%" fill="none">
+  <style>
+    .meta { font-family: 'IBM Plex Mono', 'SFMono-Regular', Consolas, monospace; font-size: 11px; letter-spacing: 0.14em; fill: #666666; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 46px; font-weight: 400; letter-spacing: -0.02em; fill: #111111; }
+    .sub { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 15px; fill: #666666; }
+    .ink { stroke: #111111; }
+    .rule { stroke: #E5E5E5; }
+    .dot { fill: #111111; }
+  </style>
+
+  
+  <line x1="0" y1="12" x2="880" y2="12" class="ink" stroke-width="1.5" />
+  <line x1="0" y1="16" x2="880" y2="16" class="rule" stroke-width="1" />
+  <line x1="0" y1="158" x2="880" y2="158" class="rule" stroke-width="1" />
+
+  
+  <text x="4" y="38" class="meta">FIELD MONOGRAPH // NO. 01</text>
+  <text x="876" y="38" text-anchor="end" class="meta">STATISTICAL PHYSICS × GENERATIVE AI</text>
+
+  
+  <text x="4" y="102" class="title">Dung Pham</text>
+  <text x="6" y="132" class="sub">Deep Learning, Reinforcement Learning &amp; Diffusion Modeling</text>
+
+  
+  <g transform="translate(560, 48)">
+    
+    <circle cx="12" cy="18" r="1.5" class="dot" opacity="0.3" />
+    <circle cx="28" cy="64" r="1.5" class="dot" opacity="0.4" />
+    <circle cx="42" cy="12" r="1.5" class="dot" opacity="0.35" />
+    <circle cx="52" cy="48" r="1.5" class="dot" opacity="0.5" />
+    <circle cx="64" cy="74" r="1.5" class="dot" opacity="0.3" />
+    <circle cx="76" cy="24" r="1.5" class="dot" opacity="0.55" />
+    <circle cx="90" cy="58" r="1.5" class="dot" opacity="0.6" />
+    <circle cx="104" cy="34" r="1.5" class="dot" opacity="0.7" />
+    <circle cx="118" cy="46" r="1.5" class="dot" opacity="0.8" />
+    
+    <path d="M 124 44 C 150 44, 158 14, 186 14 C 214 14, 222 74, 250 74 C 278 74, 286 44, 312 44" class="ink" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="312" cy="44" r="3" class="dot" />
+    <text x="12" y="94" class="meta" style="font-size: 9px;">t = T · N(0, I)</text>
+    <text x="312" y="94" text-anchor="end" class="meta" style="font-size: 9px;">t = 0 · p(x)</text>
+  </g>
+</svg>

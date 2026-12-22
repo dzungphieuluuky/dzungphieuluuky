@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 230" width="100%" fill="none">
+  <style>
+    .box { stroke: #111111; stroke-width: 1.2; fill: #FFFFFF; }
+    .box-dashed { stroke: #666666; stroke-width: 1; stroke-dasharray: 4 3; fill: #FFFFFF; }
+    .box-solid { fill: #111111; }
+    .label { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: #111111; }
+    .label-inv { font-family: 'IBM Plex Mono', monospace; font-size: 11px; fill: #FFFFFF; font-weight: 600; }
+    .edge { font-family: Georgia, serif; font-style: italic; font-size: 10px; fill: #666666; }
+    .line { stroke: #111111; stroke-width: 1.1; }
+    .line-dashed { stroke: #666666; stroke-width: 1; stroke-dasharray: 3 3; }
+  </style>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#111111" />
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#666666" />
+    </marker>
+  </defs>
+
+  
+  <rect x="10" y="18" width="128" height="36" rx="4" class="box" />
+  <text x="74" y="40" text-anchor="middle" class="label">Gaussian Noise</text>
+
+  <line x1="138" y1="36" x2="210" y2="36" class="line" marker-end="url(#arrow)" />
+  <text x="174" y="28" text-anchor="middle" class="edge">non-eq. thermo</text>
+
+  <rect x="216" y="18" width="124" height="36" rx="4" class="box" />
+  <text x="278" y="40" text-anchor="middle" class="label">Diffusion</text>
+
+  
+  <rect x="10" y="92" width="128" height="36" rx="4" class="box" />
+  <text x="74" y="114" text-anchor="middle" class="label">Replay Buffer</text>
+
+  <line x1="138" y1="110" x2="210" y2="110" class="line" marker-end="url(#arrow)" />
+  <text x="174" y="102" text-anchor="middle" class="edge">explore / exploit</text>
+
+  <rect x="216" y="92" width="124" height="36" rx="4" class="box" />
+  <text x="278" y="114" text-anchor="middle" class="label">Deep RL</text>
+
+  
+  <path d="M 340 36 L 382 36 L 382 73 L 418 73" class="line" marker-end="url(#arrow)" />
+  <path d="M 340 110 L 382 110 L 382 73" class="line" />
+
+  <rect x="424" y="48" width="184" height="50" rx="4" class="box-solid" />
+  <text x="516" y="70" text-anchor="middle" class="label-inv">High-Dimensional</text>
+  <text x="516" y="86" text-anchor="middle" class="label-inv">Representations</text>
+
+  
+  <rect x="10" y="176" width="154" height="34" rx="4" class="box-dashed" />
+  <text x="87" y="197" text-anchor="middle" class="label">deep-ml.com daily</text>
+
+  <path d="M 164 193 L 382 193 L 382 116" class="line-dashed" marker-end="url(#arrow-muted)" />
+  <text x="274" y="185" text-anchor="middle" class="edge">anti-vibe-coding habit</text>
+
+  <rect x="424" y="176" width="184" height="34" rx="4" class="box-dashed" />
+  <text x="516" y="197" text-anchor="middle" class="label">Owl ──▶ German A0.5</text>
+</svg>
